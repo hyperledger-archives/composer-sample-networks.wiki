@@ -6,11 +6,11 @@ This is a guide to writing a `README.MD` for your Business Network.
 
 In the **Define** tab this in Business Network defines:
 
-**Asset(s)**
-`Asset`
-
 **Participant(s)**
 `Participant`
+
+**Asset(s)**
+`Asset`
 
 **Transaction(s)**
 `Transaction`
