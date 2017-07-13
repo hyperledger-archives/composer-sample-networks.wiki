@@ -49,5 +49,3 @@ Submit a `Transaction` transaction:
 Summarise the the result of the test tab!
 
 Congratulations!
-
-🎈 
