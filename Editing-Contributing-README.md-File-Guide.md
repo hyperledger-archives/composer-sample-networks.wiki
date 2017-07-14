@@ -4,7 +4,7 @@ This is a guide to writing a `README.MD` for your Business Network.
 
 > Short introduction to the Business Network!
 
-In the **Define** tab this in Business Network defines:
+This business network defines:
 
 **Participant(s)**
 `Participant`
